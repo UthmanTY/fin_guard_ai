@@ -1,7 +1,7 @@
 [project]
 name = "fin-guard-ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Python financial ledger application for managing accounts and validating transactions."
 readme = "README.md"
 authors = [
     { name = "Uthman Yishawu", email = "uthmankunle2000@gmail.com" }
